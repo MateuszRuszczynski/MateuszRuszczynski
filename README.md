@@ -86,7 +86,7 @@ An independently developed backend project focused on library operations and aut
 
 I have also independently designed and developed:
 
-- **[ConcertTown](https://github.com/MateuszRuszczynski/concert-town-app) - an application for discovering, organizing, and attending events
+- **[ConcertTown](https://github.com/MateuszRuszczynski/concert-town-app)** - an application for discovering, organizing, and attending events
 - **[FlyFlow](https://github.com/MateuszRuszczynski/flyflow-api)** - a flight management system.
 - **[GymBro](https://github.com/MateuszRuszczynski/gymbro)** - a strength-training tracking application.
 
