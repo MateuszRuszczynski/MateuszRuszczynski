@@ -86,8 +86,9 @@ An independently developed backend project focused on library operations and aut
 
 I have also independently designed and developed:
 
-- **[FlyFlow](https://github.com/MateuszRuszczynski/flyflow-api)** — a flight management system.
-- **[GymBro](https://github.com/MateuszRuszczynski/gymbro)** — a strength-training tracking application.
+- **[ConcertTown](https://github.com/MateuszRuszczynski/concert-town-app) - an application for discovering, organizing, and attending events
+- **[FlyFlow](https://github.com/MateuszRuszczynski/flyflow-api)** - a flight management system.
+- **[GymBro](https://github.com/MateuszRuszczynski/gymbro)** - a strength-training tracking application.
 
 In addition, I contributed backend work to **Concert Town**, a team project. Across my project experience, I have implemented more than 50 REST API endpoints and worked on containerized environments, integrations, and automated testing.
 
@@ -108,7 +109,6 @@ I have conducted more than 10 code reviews and have experience coordinating work
 
 I'm interested in backend development, Python projects, and opportunities to build reliable software with a collaborative team.
 
-- **GitHub:** [github.com/MateuszRuszczynski](https://github.com/MateuszRuszczynski)
 - **LinkedIn:** [linkedin.com/in/mateusz-ruszczynski](https://www.linkedin.com/in/mateusz-ruszczynski)
 - **Email:** [mateusz.ruszczynski@gmail.com](mailto:mateusz.ruszczynski@gmail.com)
 
